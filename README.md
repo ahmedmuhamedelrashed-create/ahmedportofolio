@@ -1,6 +1,6 @@
-# Ahmed Arraba - Portfolio
+# Ahmed Mohamed Rashed - Portfolio
 
-Personal portfolio of Ahmed Arraba, Mobile Developer & Front-End React Developer.
+Personal portfolio of Ahmed Mohamed Rashed, Mobile Developer & Front-End React Developer.
 
 Built with Next.js, React, Tailwind CSS, Framer Motion and Three.js.
 
